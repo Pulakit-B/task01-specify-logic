@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,pass,"evidence/sim_log.txt (Case 1, T08: rst=0 en=1 a=1 b=1 -> out=1); evidence/waveform.png at 15 ns"
+T02,Missing or empty input,x,x,pass,"evidence/sim_log.txt (Case 2, T17_SYN: rst=0 en=1 a=1 b=x -> out=x); evidence/waveform.png at 25 ns"
+T03,Constraint violation,0,0,pass,"evidence/sim_log.txt (Case 3, T18_SYN: rst=1 en=1 a=1 b=1 -> out=0); evidence/waveform.png at 35 ns"

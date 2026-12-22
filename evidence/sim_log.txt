@@ -1,0 +1,5 @@
+Case 1 [Normal - T08]       | rst=0 en=1 a=1 b=1 | Expected=1 | Observed=1
+Case 2 [Missing - T17_SYN]  | rst=0 en=1 a=1 b=x | Expected=x | Observed=x
+Case 3 [Violation - T18_SYN]| rst=1 en=1 a=1 b=1 | Expected=0 | Observed=0
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_controller_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
